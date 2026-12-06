@@ -22,14 +22,21 @@ jax.config.update("jax_enable_x64", True)
 
 def test_standard_sink_parameter_counts():
     key = jax.random.PRNGKey(0)
-    # 32k LLaMA tokenizer
+    # 32k LLaMA tokenizer: full 2x2 {sink} x {qk_norm} parameter progression
     cfg32_base = standard_no_sink("125m", vocab_size=32768)
     cfg32_sink = standard_sink("125m", vocab_size=32768)
+    cfg32_qkn = build("standard_qknorm", "125m", vocab_size=32768)
+    cfg32_sink_qkn = build("standard_sink_qknorm", "125m", vocab_size=32768)
     n32_base = count_params(init_params(cfg32_base, key))
     n32_sink = count_params(init_params(cfg32_sink, key))
+    n32_qkn = count_params(init_params(cfg32_qkn, key))
+    n32_sink_qkn = count_params(init_params(cfg32_sink_qkn, key))
     assert n32_base == 110_120_448
     assert n32_sink == 110_120_592
+    assert n32_qkn == 110_121_984
+    assert n32_sink_qkn == 110_122_128  # exact parameter parity with H03/Algebraic
     assert n32_sink - n32_base == 12 * 12  # n_layers * n_heads
+    assert n32_qkn - n32_base == 12 * 2 * 64  # q_gain + k_gain per layer
 
     # 50k GPT-2 tokenizer
     cfg50_base = standard_no_sink("125m", vocab_size=50257)
@@ -95,3 +102,25 @@ def test_standard_sink_cpu_forward_grad_and_sink_updates():
     assert np.any(sink_grad != 0.0), "sink parameter must receive nonzero gradient"
     lp = eval_logprobs(params, tok, tgt, cfg, tables)
     assert lp.shape == tgt.shape and np.all(lp <= 0)
+
+
+def test_qknorm_gains_no_decay_and_nonzero_grads():
+    cfg = build("standard_sink_qknorm", "proxy", d_model=64, n_layers=2, n_heads=2, d_ff=96,
+                vocab_size=97, seq_len=16, dtype="float32", remat=False)
+    params = init_params(cfg, jax.random.PRNGKey(3))
+    mask = decay_mask(params)
+    assert mask["layers"]["q_gain"] is False
+    assert mask["layers"]["k_gain"] is False
+    tok = jax.random.randint(jax.random.PRNGKey(4), (2, 16), 0, 97)
+    tgt = jax.random.randint(jax.random.PRNGKey(5), (2, 16), 0, 97)
+    tables = position_tables(cfg, 16)
+
+    def loss_fn(p):
+        h = forward_hidden(p, tok, cfg, tables)
+        return head_loss(p, h, tgt, cfg)[0]
+
+    loss, grads = jax.value_and_grad(loss_fn)(params)
+    assert np.isfinite(loss)
+    for k in ("q_gain", "k_gain", "sink"):
+        g = np.asarray(grads["layers"][k])
+        assert np.all(np.isfinite(g)) and np.any(g != 0.0)

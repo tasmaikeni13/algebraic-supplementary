@@ -138,15 +138,38 @@ def eval_smoke():
     return out
 
 
-def dual_slice_smoke():
+def _make_dual_job(name: str, preset: str, vocab_size: int, syn_dir: Path):
+    return [{
+        "name": name,
+        "args": [
+            "--preset", preset, "--size", "125m",
+            "--seq-len", "2048", "--batch", "512", "--micro", "4", "--steps", "2",
+            "--lr", "0.0015", "--wd", "0.1", "--warmup", "1", "--schedule", "cosine",
+            "--seed", "42",
+            "--train", str(syn_dir / f"{vocab_size}_train.npy"),
+            "--valid", str(syn_dir / f"{vocab_size}_valid.npy"),
+            "--eval-tokens", "65536", "--eval-batch", "4", "--log-every", "1",
+            "--save-params",
+            "--set", f"vocab_size={vocab_size}", "--set", "attn_impl=flash", "--set", "head_impl=fused",
+        ],
+    }]
+
+
+def dual_slice_smoke(specs=None, group: str = "smoke_dual_standard_sink",
+                     report_name: str = "smoke_dual.json"):
     import numpy as np
     from standard_sink.benchmarking import write_json
 
-    group = "smoke_dual_standard_sink"
+    if specs is None:
+        specs = (
+            ("smoke_50k", "standard_sink", 50257, 123_552_144, HALF_A, 12345),
+            ("smoke_32k", "standard_sink", 32768, 110_120_592, HALF_B, 12346),
+        )
+
     syn_dir = REPO_ROOT / "runs" / group / "synthetic"
     syn_dir.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(42)
-    for vocab_size in (50257, 32768):
+    for vocab_size in sorted({s[2] for s in specs}):
         for kind in ("train", "valid"):
             np.save(syn_dir / f"{vocab_size}_{kind}.npy", rng.integers(0, vocab_size, 1_048_576 + 1, dtype=np.uint16))
 
@@ -159,76 +182,39 @@ def dual_slice_smoke():
         subprocess.run(["ssh", h, f"mkdir -p {shlex.quote(str(syn_dir))}"], check=True)
         subprocess.run(["rsync", "-a", f"{syn_dir}/", f"{h}:{syn_dir}/"], check=True)
 
-    job_50k = [{
-        "name": "smoke_50k",
-        "args": [
-            "--preset", "standard_sink", "--size", "125m",
-            "--seq-len", "2048", "--batch", "512", "--micro", "4", "--steps", "2",
-            "--lr", "0.0015", "--wd", "0.1", "--warmup", "1", "--schedule", "cosine",
-            "--seed", "42",
-            "--train", str(syn_dir / "50257_train.npy"),
-            "--valid", str(syn_dir / "50257_valid.npy"),
-            "--eval-tokens", "65536", "--eval-batch", "4", "--log-every", "1",
-            "--save-params",
-            "--set", "vocab_size=50257", "--set", "attn_impl=flash", "--set", "head_impl=fused",
-        ],
-    }]
-    job_32k = [{
-        "name": "smoke_32k",
-        "args": [
-            "--preset", "standard_sink", "--size", "125m",
-            "--seq-len", "2048", "--batch", "512", "--micro", "4", "--steps", "2",
-            "--lr", "0.0015", "--wd", "0.1", "--warmup", "1", "--schedule", "cosine",
-            "--seed", "42",
-            "--train", str(syn_dir / "32768_train.npy"),
-            "--valid", str(syn_dir / "32768_valid.npy"),
-            "--eval-tokens", "65536", "--eval-batch", "4", "--log-every", "1",
-            "--save-params",
-            "--set", "vocab_size=32768", "--set", "attn_impl=flash", "--set", "head_impl=fused",
-        ],
-    }]
-    j50_path = REPO_ROOT / "runs" / group / "jobs_50k.json"
-    j32_path = REPO_ROOT / "runs" / group / "jobs_32k.json"
-    write_json(j50_path, job_50k)
-    write_json(j32_path, job_32k)
-
-    def run_half(job_path, hosts, coord_port):
+    def run_half(name, preset, vocab_size, hosts, coord_port):
+        j_path = REPO_ROOT / "runs" / group / f"jobs_{name}.json"
+        write_json(j_path, _make_dual_job(name, preset, vocab_size, syn_dir))
         subprocess.run([
             PY, str(REPO_ROOT / "standard_sink/scripts/run_slice.py"),
-            str(job_path), "--group", group,
+            str(j_path), "--group", group,
             "--hosts", ",".join(hosts),
             "--tpu-port", "8476", "--coord-port", str(coord_port),
             "--no-sync",
         ], cwd=REPO_ROOT, check=True)
 
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        f50 = pool.submit(run_half, j50_path, HALF_A, 12345)
-        f32 = pool.submit(run_half, j32_path, HALF_B, 12346)
-        f50.result()
-        f32.result()
+    with ThreadPoolExecutor(max_workers=len(specs)) as pool:
+        futs = [pool.submit(run_half, name, preset, vocab, hosts, port)
+                for name, preset, vocab, _, hosts, port in specs]
+        for fut in futs:
+            fut.result()
 
-    r50 = json.loads((REPO_ROOT / "runs" / group / "smoke_50k/result.json").read_text())
-    r32 = json.loads((REPO_ROOT / "runs" / group / "smoke_32k/result.json").read_text())
-    assert r50["devices"] == 16 and r50["processes"] == 4 and r50["n_params"] == 123_552_144
-    assert r32["devices"] == 16 and r32["processes"] == 4 and r32["n_params"] == 110_120_592
-    assert r50["completed_steps"] == 2 and np.isfinite(r50["final_eval_nll"])
-    assert r32["completed_steps"] == 2 and np.isfinite(r32["final_eval_nll"])
-    assert (REPO_ROOT / "runs" / group / "smoke_50k/params.npz").is_file()
-    assert (REPO_ROOT / "runs" / group / "smoke_32k/params.npz").is_file()
+    report = {"passed": True}
+    for name, _, _, expected_params, _, _ in specs:
+        res = json.loads((REPO_ROOT / "runs" / group / name / "result.json").read_text())
+        assert res["devices"] == 16 and res["processes"] == 4 and res["n_params"] == expected_params
+        assert res["completed_steps"] == 2 and np.isfinite(res["final_eval_nll"])
+        assert (REPO_ROOT / "runs" / group / name / "params.npz").is_file()
+        report[name] = {k: res[k] for k in ("n_params", "devices", "processes", "accum", "final_eval_nll", "mean_tok_per_s")}
 
-    report = {
-        "passed": True,
-        "smoke_50k": {k: r50[k] for k in ("n_params", "devices", "processes", "accum", "final_eval_nll", "mean_tok_per_s")},
-        "smoke_32k": {k: r32[k] for k in ("n_params", "devices", "processes", "accum", "final_eval_nll", "mean_tok_per_s")},
-    }
-    write_json(REPO_ROOT / "results/standard_sink/smoke_dual.json", report)
-    print("[dual_slice_smoke] PASSED:", json.dumps(report, indent=2), flush=True)
+    write_json(REPO_ROOT / "results/standard_sink" / report_name, report)
+    print(f"[dual_slice_smoke] PASSED ({report_name}):", json.dumps(report, indent=2), flush=True)
 
 
 def main():
     import os
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--mode", choices=("chip", "eval", "dual", "all"), default="all")
+    p.add_argument("--mode", choices=("chip", "eval", "dual", "qknorm", "all"), default="all")
     a = p.parse_args()
     on_single_chip = os.environ.get("TPU_CHIPS_PER_PROCESS_BOUNDS") == "1,1,1"
     if a.mode in ("chip", "all"):
@@ -245,6 +231,15 @@ def main():
                             str(Path(__file__).resolve()), "--mode", "eval"], cwd=REPO_ROOT, check=True)
     if a.mode in ("dual", "all"):
         dual_slice_smoke()
+    if a.mode == "qknorm":
+        dual_slice_smoke(
+            specs=(
+                ("smoke_qknorm_32k", "standard_qknorm", 32768, 110_121_984, HALF_A, 12345),
+                ("smoke_sink_qknorm_32k", "standard_sink_qknorm", 32768, 110_122_128, HALF_B, 12346),
+            ),
+            group="smoke_dual_qknorm",
+            report_name="smoke_dual_qknorm.json",
+        )
     return 0
 
 

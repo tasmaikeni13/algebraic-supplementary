@@ -13,23 +13,37 @@ SIZES: Dict[str, Dict[str, int]] = {
 }
 
 
+def _make_standard(size: str, *, sink: str, qk_norm: bool, **overrides) -> LMConfig:
+    cfg = LMConfig(**SIZES[size], norm="rms", ffn="swiglu", pos="rope",
+                   attn="softmax", sink=sink, sink_init=0.0, qk_norm=qk_norm, head="ce")
+    return replace(cfg, **overrides)
+
+
 def standard_sink(size: str = "125m", **overrides) -> LMConfig:
     """Learned RMS gains, SwiGLU, RoPE, softmax attention + learned per-head sink, cross-entropy."""
-    cfg = LMConfig(**SIZES[size], norm="rms", ffn="swiglu", pos="rope",
-                   attn="softmax", sink="learned", sink_init=0.0, qk_norm=False, head="ce")
-    return replace(cfg, **overrides)
+    return _make_standard(size, sink="learned", qk_norm=False, **overrides)
 
 
 def standard_no_sink(size: str = "125m", **overrides) -> LMConfig:
-    """Baseline standard Transformer without sink (for smoke comparisons)."""
-    cfg = LMConfig(**SIZES[size], norm="rms", ffn="swiglu", pos="rope",
-                   attn="softmax", sink="none", sink_init=0.0, qk_norm=False, head="ce")
-    return replace(cfg, **overrides)
+    """Baseline standard Transformer without sink."""
+    return _make_standard(size, sink="none", qk_norm=False, **overrides)
+
+
+def standard_qknorm(size: str = "125m", **overrides) -> LMConfig:
+    """Standard Transformer with learned QK-Norm RMS gains and no attention sink."""
+    return _make_standard(size, sink="none", qk_norm=True, **overrides)
+
+
+def standard_sink_qknorm(size: str = "125m", **overrides) -> LMConfig:
+    """Standard Transformer with both learned QK-Norm RMS gains and learned per-head sink."""
+    return _make_standard(size, sink="learned", qk_norm=True, **overrides)
 
 
 PRESETS = {
     "standard_sink": standard_sink,
     "standard": standard_no_sink,
+    "standard_qknorm": standard_qknorm,
+    "standard_sink_qknorm": standard_sink_qknorm,
 }
 
 

@@ -19,15 +19,18 @@ def float32_pallas_context():
         yield
 
 
-@pytest.mark.parametrize("seq_len", [128, 256, 512, 1024, 2048])
-def test_flash_softmax_with_sink_matches_dense_all_buckets(seq_len):
+@pytest.mark.parametrize("seq_len,use_sink", [
+    (128, True), (256, True), (512, True), (1024, True), (2048, True),
+    (512, False), (2048, False),
+])
+def test_flash_softmax_matches_dense_all_buckets(seq_len, use_sink):
     B, H, D = 2, 12, 64
     ks = jax.random.split(jax.random.PRNGKey(7), 5)
     q = jax.random.normal(ks[0], (B, H, seq_len, D), jnp.bfloat16)
     k = jax.random.normal(ks[1], (B, H, seq_len, D), jnp.bfloat16)
     v = jax.random.normal(ks[2], (B, H, seq_len, D), jnp.bfloat16)
     g = jax.random.normal(ks[3], (B, H, seq_len, D), jnp.bfloat16)
-    sink = (jax.random.normal(ks[4], (H,), jnp.float32) * 0.5)[None, :, None, None]
+    sink = (jax.random.normal(ks[4], (H,), jnp.float32) * 0.5)[None, :, None, None] if use_sink else None
 
     f_flash = lambda q, k, v, s: flash_attention(q, k, v, s, kind="softmax", block=512, range_guard=False)
     f_dense = lambda q, k, v, s: S.softmax_attention(q, k, v, sink_logit=s)
@@ -39,13 +42,14 @@ def test_flash_softmax_with_sink_matches_dense_all_buckets(seq_len):
 
     loss_flash = lambda q, k, v, s: jnp.sum(f_flash(q, k, v, s).astype(jnp.float32) * g.astype(jnp.float32))
     loss_dense = lambda q, k, v, s: jnp.sum(f_dense(q, k, v, s).astype(jnp.float32) * g.astype(jnp.float32))
-    g1 = jax.jit(jax.grad(loss_flash, argnums=(0, 1, 2, 3)))(q, k, v, sink)
-    g2 = jax.jit(jax.grad(loss_dense, argnums=(0, 1, 2, 3)))(q, k, v, sink)
+    argnums = (0, 1, 2, 3) if use_sink else (0, 1, 2)
+    g1 = jax.jit(jax.grad(loss_flash, argnums=argnums))(q, k, v, sink)
+    g2 = jax.jit(jax.grad(loss_dense, argnums=argnums))(q, k, v, sink)
     for idx, (a, b) in enumerate(zip(g1, g2)):
         a, b = np.asarray(a, jnp.float32), np.asarray(b, jnp.float32)
         assert np.isfinite(a).all()
         rel = np.linalg.norm(a - b) / max(np.linalg.norm(b), 1e-6)
-        assert rel < 0.025, f"seq={seq_len} arg={idx} rel={rel}"
+        assert rel < 0.025, f"seq={seq_len} sink={use_sink} arg={idx} rel={rel}"
 
 
 @pytest.mark.parametrize("vocab_size", [32768, 50257])

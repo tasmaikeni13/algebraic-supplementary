@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "smoke_qknorm_32k": {
+    "n_params": 110121984,
+    "devices": 16,
+    "processes": 4,
+    "accum": 8,
+    "final_eval_nll": 10.5224609375,
+    "mean_tok_per_s": 3064672.057150861
+  },
+  "smoke_sink_qknorm_32k": {
+    "n_params": 110122128,
+    "devices": 16,
+    "processes": 4,
+    "accum": 8,
+    "final_eval_nll": 10.52110481262207,
+    "mean_tok_per_s": 3082121.056490589
+  }
+}

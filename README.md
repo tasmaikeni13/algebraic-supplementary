@@ -49,21 +49,28 @@ Evaluated on an identical 2.5B FineWeb-Edu token budget (125M parameter scale, T
 
 ---
 
-### 3. Standard Softmax with Learned Background Sink (`standard_sink`)
+### 3. Standard Softmax Controls: Learned Background Sink × QK-Norm (`standard_sink`)
 
-Because the algebraic asinh attention mechanism includes a learned per-head background sink logit $b \in \mathbb{R}$, I also evaluate a matched **Standard + Learned Sink** control (`standard_sink`) that adds the exact same per-head learned sink parameter ($+144$ parameters across 12 layers $\times$ 12 heads, attending to a zero value vector) to standard FlashAttention softmax on the same 2.5B FineWeb-Edu budget (125M scale, seed 42, cosine schedule):
+Because the algebraic asinh attention mechanism combines the birational $\rho(s/8)^{16}$ kernel with QK-norm (`q_gain`, `k_gain`) and a learned per-head background sink logit $b \in \mathbb{R}$, I evaluate a complete $2 \times 2$ sub-ablation on standard FlashAttention softmax over `{sink: none, learned}` $\times$ `{qk_norm: False, True}` on the 32k factorial benchmark (125M scale, 2.5B FineWeb-Edu tokens, seed 42, cosine schedule), together with the 50k GPT-2 learned-sink control:
 
-| Tokenizer | Architecture | Params | Eval NLL | Eval PPL | Zero-Shot Macro | Throughput | Train Time |
-|:---|:---|---:|---:|---:|---:|---:|---:|
-| **32k LLaMA** | Standard (no sink) | 110,120,448 | 2.9136 | 18.42 | — | 757,512 tok/s (dense) | 55.2 min |
-| **32k LLaMA** | **Standard + Learned Sink** | 110,120,592 | **2.9157** | 18.46 | 38.71% | 1,681,675 tok/s | 24.9 min |
-| **32k LLaMA** | H03 (Asinh Attention only) | 110,122,128 | 2.8974 | 18.13 | — | 533,830 tok/s | 78.3 min |
-| **32k LLaMA** | Algebraic | 110,122,128 | **2.8757** | 17.74 | — | ~530k tok/s | ~78 min |
-| **50k GPT-2** | Standard (no sink, s42) | 123,552,000 | 3.2028 | 24.60 | 39.35% | ~1.57M tok/s | 26.8 min |
-| **50k GPT-2** | **Standard + Learned Sink** | 123,552,144 | **3.2017** | 24.57 | 38.93% | 1,588,590 tok/s | 26.5 min |
-| **50k GPT-2** | Algebraic (s42) | 123,553,680 | **3.1630** | 23.64 | 38.94% | ~1.46M tok/s | 28.9 min |
+| Tokenizer | Architecture | Sink | QK-Norm | Params | Eval NLL | Eval PPL | Δ vs Standard | Zero-Shot Macro | Throughput | Train Time |
+|:---|:---|:---:|:---:|---:|---:|---:|---:|---:|---:|---:|
+| **32k LLaMA** | Standard (baseline) | none | False | 110,120,448 | 2.9136 | 18.42 | *baseline* | — | 757,512 tok/s (dense) | 55.2 min |
+| **32k LLaMA** | **Standard + Sink** | learned | False | 110,120,592 | 2.9157 | 18.46 | +0.0021 | 38.71% | 1,681,675 tok/s | 24.9 min |
+| **32k LLaMA** | **Standard + QK-Norm** | none | True | 110,121,984 | 2.9033 | 18.23 | -0.0103 | — | 1,519,045 tok/s | 27.6 min |
+| **32k LLaMA** | **Standard + Sink + QK-Norm** | learned | True | 110,122,128 | 2.9017 | 18.20 | -0.0119 | — | 1,530,000 tok/s | 27.4 min |
+| **32k LLaMA** | H03 (Asinh Attention only) | learned | True | 110,122,128 | **2.8974** | 18.13 | **-0.0162** | — | 533,830 tok/s | 78.3 min |
+| **32k LLaMA** | Algebraic (full model) | learned | True | 110,122,128 | **2.8757** | 17.74 | **-0.0379** | — | ~530k tok/s | ~78 min |
+| **50k GPT-2** | Standard (no sink, s42) | none | False | 123,552,000 | 3.2028 | 24.60 | *baseline* | 39.35% | ~1.57M tok/s | 26.8 min |
+| **50k GPT-2** | **Standard + Sink** | learned | False | 123,552,144 | 3.2017 | 24.57 | -0.0011 | 38.93% | 1,588,590 tok/s | 26.5 min |
+| **50k GPT-2** | Algebraic (s42) | learned | True | 123,553,680 | **3.1630** | 23.64 | **-0.0398** | 38.94% | ~1.46M tok/s | 28.9 min |
 
-Adding a learned sink to standard softmax is essentially loss-neutral (`+0.0021` NLL on 32k; `-0.0011` NLL on 50k), leaving the asinh (`2.8974` vs `2.9157`) and full algebraic (`2.8757` on 32k; `3.1630` on 50k) improvements intact. Full zero-shot and needle-recall metrics are reported in [`results/standard_sink/README.md`](results/standard_sink/README.md) and [`results/standard_sink/summary.json`](results/standard_sink/summary.json).
+This $2 \times 2$ decomposition cleanly separates the mechanisms inside `H03` (`-0.0162` NLL vs baseline):
+- Adding the learned background sink alone is loss-neutral (`+0.0021` NLL on 32k; `-0.0011` NLL on 50k).
+- Adding QK-norm stabilizes attention logit scale and contributes `-0.0103` NLL in isolation (`-0.0119` NLL when combined with the learned sink).
+- Even at exact mechanism and parameter parity (`110,122,128` params with both QK-norm and learned sink), swapping exponential softmax for the algebraic $\rho(s/8)^{16}$ attention kernel improves validation NLL by a further **`-0.0043` nats** (`2.8974` vs `2.9017`), while the full algebraic architecture leads `Standard + Sink + QK-Norm` by **`-0.0260` nats** (`2.8757` vs `2.9017`).
+
+Full results and summaries are archived in [`results/standard_sink/README.md`](results/standard_sink/README.md), [`results/standard_sink/qknorm_README.md`](results/standard_sink/qknorm_README.md), [`results/standard_sink/summary.json`](results/standard_sink/summary.json), and [`results/standard_sink/qknorm_summary.json`](results/standard_sink/qknorm_summary.json).
 
 ---
 
@@ -72,9 +79,9 @@ Adding a learned sink to standard softmax is essentially loss-neutral (`+0.0021`
 The 16-model factorial ablation reveals three primary empirical findings:
 
 #### A. Individual Component Attribution: Asinh Attention and Alg-CE Loss
-1. **Asinh Attention Alone (`H03`: -0.0162 NLL / -0.29 PPL)**:
+1. **Asinh Attention (`H03`: -0.0162 NLL / -0.29 PPL)**:
    - Introducing bounded algebraic power attention $\rho(s/8)^{16}$ with QK-norm and a learned sink accounts for **42.6% of the total architectural advantage** in isolation.
-   - Bounded polynomial algebraic decay stabilizes attention entropy across all 12 layers and prevents the attention sink collapse observed in standard Softmax.
+   - Within that `-0.0162` reduction, the $2 \times 2$ softmax control in Section 3 attributes `-0.0103` to QK-norm (`-0.0119` with the learned sink) and `-0.0043` directly to replacing the exponential kernel with $\rho(s/8)^{16}$.
 2. **Alg-CE Output Head Alone (`H04`: -0.0123 NLL / -0.22 PPL)**:
    - Introducing the algebraic likelihood head $\rho(z/2)^8$ accounts for **32.5% of the total architectural advantage** in isolation.
    - The exact algebraic gradient of Alg-CE acts as an intrinsic regularizer that suppresses logit norm divergence ($\|z\| \to \infty$).
@@ -106,9 +113,9 @@ Every primitive across the full Algebraic Transformer forward, backward, and opt
 - `src/algebraic/`: Core algebraic model definitions, primitives, and training loops.
 - `hybrid/`: Complete registry, configs, and metadata for all 14 hybrid presets (`H01`–`H14`).
 - `cubic/`: Standalone pure-ALU Hermite polynomial schedule package and tests.
-- `standard_sink/`: Standard Transformer with learned per-head background sink (`sink="learned"`), Pallas FlashAttention kernels, and dual-slice training/evaluation scripts.
+- `standard_sink/`: Standard Transformer controls with learned per-head background sink and QK-Norm (`standard_sink`, `standard_qknorm`, `standard_sink_qknorm`), Pallas FlashAttention kernels, and dual-slice training/evaluation scripts.
 - `results/hybrids/`: Full JSON reports (`hybrid_comparison.json`) and summary README.
-- `results/standard_sink/`: Complete 50k and 32k `standard_sink` training telemetry, zero-shot evaluations, recall benchmarks, and `summary.json`.
+- `results/standard_sink/`: Complete 50k and 32k `standard_sink` + QK-Norm training telemetry, zero-shot/recall benchmarks, `summary.json`, and `qknorm_summary.json`.
 - `tests/`: Pytest suite verifying mathematical invariants, primitive audits, and XLA compilation.
 
 ---
