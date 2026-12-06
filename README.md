@@ -2,7 +2,7 @@
 
 ## Factorial Ablation of 14 Hybrid Architectures & Algebraic Transformer Benchmark
 
-This repository contains the supplementary experimental suite, raw training logs, and factorial evaluation scripts for the Algebraic Transformer. Pretraining was conducted at 125M parameter scale on 2.5B tokens of FineWeb-Edu across a Google Cloud TPU v4-32 slice with AdamW (seed 42).
+This repository contains the supplementary experimental suite, raw training logs, and ablation evaluation scripts for the Algebraic Transformer. Pretraining was conducted at 125M parameter scale on 2.5B tokens of FineWeb-Edu across Google Cloud TPU v4-32 and v4-64 slices with AdamW (seed 42).
 
 ### 1. Complete 16-Architecture Factorial Matrix (Cosine Schedule Parity)
 
@@ -49,7 +49,25 @@ Evaluated on an identical 2.5B FineWeb-Edu token budget (125M parameter scale, T
 
 ---
 
-### 3. Empirical Factorial Attribution and Variance Analysis
+### 3. Standard Softmax with Learned Background Sink (`standard_sink`)
+
+Because the algebraic asinh attention mechanism includes a learned per-head background sink logit $b \in \mathbb{R}$, I also evaluate a matched **Standard + Learned Sink** control (`standard_sink`) that adds the exact same per-head learned sink parameter ($+144$ parameters across 12 layers $\times$ 12 heads, attending to a zero value vector) to standard FlashAttention softmax on the same 2.5B FineWeb-Edu budget (125M scale, seed 42, cosine schedule):
+
+| Tokenizer | Architecture | Params | Eval NLL | Eval PPL | Zero-Shot Macro | Throughput | Train Time |
+|:---|:---|---:|---:|---:|---:|---:|---:|
+| **32k LLaMA** | Standard (no sink) | 110,120,448 | 2.9136 | 18.42 | — | 757,512 tok/s (dense) | 55.2 min |
+| **32k LLaMA** | **Standard + Learned Sink** | 110,120,592 | **2.9157** | 18.46 | 38.71% | 1,681,675 tok/s | 24.9 min |
+| **32k LLaMA** | H03 (Asinh Attention only) | 110,122,128 | 2.8974 | 18.13 | — | 533,830 tok/s | 78.3 min |
+| **32k LLaMA** | Algebraic | 110,122,128 | **2.8757** | 17.74 | — | ~530k tok/s | ~78 min |
+| **50k GPT-2** | Standard (no sink, s42) | 123,552,000 | 3.2028 | 24.60 | 39.35% | ~1.57M tok/s | 26.8 min |
+| **50k GPT-2** | **Standard + Learned Sink** | 123,552,144 | **3.2017** | 24.57 | 38.93% | 1,588,590 tok/s | 26.5 min |
+| **50k GPT-2** | Algebraic (s42) | 123,553,680 | **3.1630** | 23.64 | 38.94% | ~1.46M tok/s | 28.9 min |
+
+Adding a learned sink to standard softmax is essentially loss-neutral (`+0.0021` NLL on 32k; `-0.0011` NLL on 50k), leaving the asinh (`2.8974` vs `2.9157`) and full algebraic (`2.8757` on 32k; `3.1630` on 50k) improvements intact. Full zero-shot and needle-recall metrics are reported in [`results/standard_sink/README.md`](results/standard_sink/README.md) and [`results/standard_sink/summary.json`](results/standard_sink/summary.json).
+
+---
+
+### 4. Empirical Factorial Attribution and Variance Analysis
 
 The 16-model factorial ablation reveals three primary empirical findings:
 
@@ -72,7 +90,7 @@ The 16-model factorial ablation reveals three primary empirical findings:
 
 ---
 
-### 4. Mathematical Non-Transcendental Verification
+### 5. Mathematical Non-Transcendental Verification
 
 Every primitive across the full Algebraic Transformer forward, backward, and optimization pipeline is computable using strictly addition, subtraction, multiplication, division, and reciprocal square roots (`lax.rsqrt`):
 - **Attention**: $\rho(s/c)^n$ where $\rho(x) = x + \sqrt{1 + x^2} = \exp(\mathrm{asinh}\, x)$ evaluated via rational algebra.
@@ -83,15 +101,17 @@ Every primitive across the full Algebraic Transformer forward, backward, and opt
 
 ---
 
-### 5. Repository Structure & Main Repository Link
+### 6. Repository Structure & Main Repository Link
 - For 350M and 1B scaling laws, zero-shot benchmarks, needle recall evaluations, and publication manuscript, see the main repository at [`algebraic-transformer`](https://github.com/tasmaikeni13/algebraic-transformer).
 - `src/algebraic/`: Core algebraic model definitions, primitives, and training loops.
 - `hybrid/`: Complete registry, configs, and metadata for all 14 hybrid presets (`H01`–`H14`).
 - `cubic/`: Standalone pure-ALU Hermite polynomial schedule package and tests.
+- `standard_sink/`: Standard Transformer with learned per-head background sink (`sink="learned"`), Pallas FlashAttention kernels, and dual-slice training/evaluation scripts.
 - `results/hybrids/`: Full JSON reports (`hybrid_comparison.json`) and summary README.
+- `results/standard_sink/`: Complete 50k and 32k `standard_sink` training telemetry, zero-shot evaluations, recall benchmarks, and `summary.json`.
 - `tests/`: Pytest suite verifying mathematical invariants, primitive audits, and XLA compilation.
 
 ---
 
-### 6. Acknowledgments
-Special thanks to Google's TPU Research Cloud (TRC) team for generously providing and extending Cloud TPU v4-32 compute access, which made training and evaluating all 14 hybrid architectures and schedule benchmarks possible.
+### 7. Acknowledgments
+Special thanks to Google's TPU Research Cloud (TRC) team for generously providing and extending Cloud TPU v4-32 and v4-64 compute access, which made training and evaluating all 14 hybrid architectures, schedule benchmarks, and sink controls possible.

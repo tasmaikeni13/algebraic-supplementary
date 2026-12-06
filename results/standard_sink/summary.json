@@ -1,0 +1,265 @@
+{
+  "scale": "125m",
+  "tokens": 2500000000,
+  "seed": 42,
+  "arms": {
+    "50k_gpt2": {
+      "label": "standard_sink_50k_s42",
+      "tokenizer": "gpt2",
+      "vocab_size": 50257,
+      "n_params": 123552144,
+      "final_eval_nll": 3.201653546974307,
+      "final_eval_ppl": 24.573129445320298,
+      "final_train_loss": 3.137594223022461,
+      "train_seconds": 1589.1734385490417,
+      "mean_tok_per_s": 1588590.0670958653,
+      "eval_nll_by_log2_position": [
+        5.774671570199435,
+        5.17346676842111,
+        4.732556956713317,
+        4.314179611987755,
+        3.9392049884209865,
+        3.669529798333762,
+        3.4715185690610135,
+        3.330212607002649,
+        3.2530040124156434,
+        3.2052877719483535,
+        3.179485799000431,
+        3.1640950160665957
+      ],
+      "zero_shot": {
+        "arc_easy": 0.4305555555555556,
+        "arc_challenge": 0.2363481228668942,
+        "hellaswag": 0.28251344353714397,
+        "piqa": 0.6142546245919478,
+        "openbookqa": 0.262,
+        "winogrande": 0.5193370165745856,
+        "boolq": 0.5840978593272171,
+        "lambada": 0.1851348728895789
+      },
+      "zero_shot_macro_avg": 0.3892801869178654,
+      "recall": {
+        "associative_recall": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.178125,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0.0578125,
+            "recognition_accuracy": 0.828125,
+            "needle_recall": 0.0578125,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0.0625,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.0625,
+            "count": 32
+          }
+        },
+        "latest_value": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.296875,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0.075,
+            "recognition_accuracy": 0.5015625,
+            "needle_recall": 0.075,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0.0625,
+            "recognition_accuracy": 0.59375,
+            "needle_recall": 0.0625,
+            "count": 32
+          }
+        },
+        "multi_needle": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.178125,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.984375,
+            "needle_recall": 0.003125,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.020833333333333332,
+            "count": 32
+          }
+        },
+        "needle_passkey": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.203125,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0.0109375,
+            "recognition_accuracy": 0.9171875,
+            "needle_recall": 0.0109375,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0.1875,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.1875,
+            "count": 32
+          }
+        }
+      },
+      "recall_seconds": 280.89420269196853,
+      "zero_shot_seconds": 104.63271376199555
+    },
+    "32k_llama32k": {
+      "label": "standard_sink_32k_s42",
+      "tokenizer": "llama32k",
+      "vocab_size": 32768,
+      "n_params": 110120592,
+      "final_eval_nll": 2.9157190557386055,
+      "final_eval_ppl": 18.462082897716574,
+      "final_train_loss": 2.866456985473633,
+      "train_seconds": 1496.9937944412231,
+      "mean_tok_per_s": 1681674.789496,
+      "eval_nll_by_log2_position": [
+        5.446278220317403,
+        4.829765648138328,
+        4.342136826671538,
+        3.9747091394955993,
+        3.632632539409106,
+        3.361019869808291,
+        3.173473579106761,
+        3.038628359004611,
+        2.973893860568766,
+        2.923819471585763,
+        2.8893093614854286,
+        2.880068488453408
+      ],
+      "zero_shot": {
+        "arc_easy": 0.38341750841750843,
+        "arc_challenge": 0.24061433447098976,
+        "hellaswag": 0.28161720772754434,
+        "piqa": 0.6039173014145811,
+        "openbookqa": 0.278,
+        "winogrande": 0.5169692186266772,
+        "boolq": 0.618960244648318,
+        "lambada": 0.1731030467688725
+      },
+      "zero_shot_macro_avg": 0.38707485775931144,
+      "recall": {
+        "associative_recall": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.21875,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0.0421875,
+            "recognition_accuracy": 0.9515625,
+            "needle_recall": 0.0421875,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0.40625,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.40625,
+            "count": 32
+          }
+        },
+        "latest_value": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.2140625,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0.0140625,
+            "recognition_accuracy": 0.5625,
+            "needle_recall": 0.0140625,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.84375,
+            "needle_recall": 0.0,
+            "count": 32
+          }
+        },
+        "multi_needle": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.2984375,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.0234375,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.046875,
+            "count": 32
+          }
+        },
+        "needle_passkey": {
+          "absent": {
+            "exact_match": 0,
+            "recognition_accuracy": 0.259375,
+            "needle_recall": 0.0,
+            "count": 640
+          },
+          "present": {
+            "exact_match": 0.040625,
+            "recognition_accuracy": 0.996875,
+            "needle_recall": 0.040625,
+            "count": 640
+          },
+          "short": {
+            "exact_match": 0.34375,
+            "recognition_accuracy": 1,
+            "needle_recall": 0.34375,
+            "count": 32
+          }
+        }
+      },
+      "recall_seconds": 261.804088106961,
+      "zero_shot_seconds": 105.16013099905103
+    }
+  },
+  "baselines": {
+    "50k_standard_s42_no_sink": {
+      "final_eval_nll": 3.202780012224541,
+      "final_eval_ppl": 24.6008258183021
+    },
+    "50k_algebraic_s42": {
+      "final_eval_nll": 3.162987404182309,
+      "final_eval_ppl": 23.6413
+    },
+    "32k_standard_s42_no_sink": {
+      "final_eval_nll": 2.9136062723691345,
+      "final_eval_ppl": 18.4231176930173
+    },
+    "32k_algebraic_s42": {
+      "final_eval_nll": 2.8756507381063994,
+      "final_eval_ppl": 17.73696248420856
+    }
+  }
+}

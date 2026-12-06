@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "smoke_50k": {
+    "n_params": 123552144,
+    "devices": 16,
+    "processes": 4,
+    "accum": 8,
+    "final_eval_nll": 10.981552124023438,
+    "mean_tok_per_s": 3210227.1522666607
+  },
+  "smoke_32k": {
+    "n_params": 110120592,
+    "devices": 16,
+    "processes": 4,
+    "accum": 8,
+    "final_eval_nll": 10.520999908447266,
+    "mean_tok_per_s": 3392937.865923283
+  }
+}

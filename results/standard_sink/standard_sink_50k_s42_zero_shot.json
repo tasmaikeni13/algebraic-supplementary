@@ -1,0 +1,292 @@
+{
+  "results": {
+    "arc_easy": {
+      "correct": 1023,
+      "total": 2376,
+      "accuracy": 0.4305555555555556,
+      "truncated_pairs": 0
+    },
+    "arc_challenge": {
+      "correct": 277,
+      "total": 1172,
+      "accuracy": 0.2363481228668942,
+      "truncated_pairs": 0
+    },
+    "hellaswag": {
+      "correct": 2837,
+      "total": 10042,
+      "accuracy": 0.28251344353714397,
+      "truncated_pairs": 0
+    },
+    "piqa": {
+      "correct": 1129,
+      "total": 1838,
+      "accuracy": 0.6142546245919478,
+      "truncated_pairs": 0
+    },
+    "openbookqa": {
+      "correct": 131,
+      "total": 500,
+      "accuracy": 0.262,
+      "truncated_pairs": 0
+    },
+    "winogrande": {
+      "correct": 658,
+      "total": 1267,
+      "accuracy": 0.5193370165745856,
+      "truncated_pairs": 0
+    },
+    "boolq": {
+      "correct": 1910,
+      "total": 3270,
+      "accuracy": 0.5840978593272171,
+      "truncated_pairs": 0
+    },
+    "lambada": {
+      "correct": 954,
+      "total": 5153,
+      "accuracy": 0.1851348728895789,
+      "truncated_pairs": 0
+    }
+  },
+  "dataset_metadata": {
+    "datasets": {
+      "arc_easy": {
+        "source": "allenai/ai2_arc",
+        "config": "ARC-Easy",
+        "split": "test",
+        "source_url": "https://huggingface.co/datasets/allenai/ai2_arc",
+        "rows": 2376,
+        "sha256": "a5cdebe23efa19d62cd886ccdb303fdb3b29477eaabfcce7c9e029aa4753e3c9",
+        "limited": false
+      },
+      "arc_challenge": {
+        "source": "allenai/ai2_arc",
+        "config": "ARC-Challenge",
+        "split": "test",
+        "source_url": "https://huggingface.co/datasets/allenai/ai2_arc",
+        "rows": 1172,
+        "sha256": "8fca890b8d2bcd5851fa1481910761a57df385731b1ffaed41c763fbdd19ab64",
+        "limited": false
+      },
+      "hellaswag": {
+        "source": "Rowan/hellaswag",
+        "config": "default",
+        "split": "validation",
+        "source_url": "https://huggingface.co/datasets/Rowan/hellaswag",
+        "rows": 10042,
+        "sha256": "640e4a9e5a9476a84c7ecbc596afc27352522adaae04a7e8b9cc7dfd4394a10a",
+        "limited": false
+      },
+      "piqa": {
+        "source": "lighteval/piqa",
+        "config": "plain_text",
+        "split": "validation",
+        "source_url": "https://huggingface.co/datasets/lighteval/piqa",
+        "rows": 1838,
+        "sha256": "ab59bae6959e7342e6d56493f2c3471746e6ce10247ec223ce8885c8cdb171cc",
+        "limited": false
+      },
+      "openbookqa": {
+        "source": "allenai/openbookqa",
+        "config": "main",
+        "split": "test",
+        "source_url": "https://huggingface.co/datasets/allenai/openbookqa",
+        "rows": 500,
+        "sha256": "14df54cfd691bf86e1af8198b5f72c6875bc6818935e06ac24257c9e2ed1e60d",
+        "limited": false
+      },
+      "winogrande": {
+        "source": "allenai/winogrande",
+        "config": "winogrande_xl",
+        "split": "validation",
+        "source_url": "https://huggingface.co/datasets/allenai/winogrande",
+        "rows": 1267,
+        "sha256": "577851fdf631a05a5eaddd18f0840d149e342b36bd9349bc5434fd3053fd65e7",
+        "limited": false
+      },
+      "boolq": {
+        "source": "google/boolq",
+        "config": "default",
+        "split": "validation",
+        "source_url": "https://huggingface.co/datasets/google/boolq",
+        "rows": 3270,
+        "sha256": "e2520982a180e64bb570c8bea55076b0f7f5abe09e0a1f36499e0b0b84bf963c",
+        "limited": false
+      },
+      "lambada": {
+        "source": "cimec/lambada",
+        "config": "plain_text",
+        "split": "test",
+        "source_url": "https://huggingface.co/datasets/cimec/lambada",
+        "rows": 5153,
+        "sha256": "8601deebd0028f3cc5fe2ede500bc0304521518eeb43d312d446329e62583dbe",
+        "limited": false
+      }
+    }
+  },
+  "limited": false,
+  "limit": null,
+  "seconds": 104.63271376199555,
+  "run": "/home/tasma/algebraic-supplementary/runs/standard_sink_125m/standard_sink_50k_s42",
+  "protocol": "algebraic-zero-shot-mean-continuation-logprob",
+  "checkpoint": {
+    "params_sha256": "b0775dd7023c5d708baf1ff733a75b34162c6b804eb8a6b8fd116bb3bdbf78cb",
+    "meta_sha256": "a5e0699921fd8eedb4f44884245d8eaa5fe46ce0d1fb4ca6f5a62655286e2313",
+    "result_sha256": "c31d3cb0a5d887ea3dcf070409abef86cfbec2ec63c2fb66d086514d7d8c0d31",
+    "config": {
+      "vocab_size": 50257,
+      "d_model": 768,
+      "n_layers": 12,
+      "n_heads": 12,
+      "d_ff": 2048,
+      "seq_len": 2048,
+      "norm": "rms",
+      "eps": 1e-05,
+      "ffn": "swiglu",
+      "alu_beta": 1.0,
+      "pos": "rope",
+      "rope_base": 10000.0,
+      "rope_fraction": 1.0,
+      "attn": "softmax",
+      "attn_n": 8,
+      "attn_c": 1.0,
+      "sink": "learned",
+      "sink_init": 0.0,
+      "qk_norm": false,
+      "head": "ce",
+      "head_n": 16,
+      "head_c": 16.0,
+      "init_std": 0.02,
+      "out_init_scale": 1.0,
+      "dtype": "bfloat16",
+      "remat": true,
+      "attn_impl": "flash",
+      "flash_block": 512,
+      "head_impl": "fused",
+      "head_block_n": 128,
+      "head_block_v": 512
+    },
+    "training_args": {
+      "preset": "standard_sink",
+      "size": "125m",
+      "set": [
+        "vocab_size=50257",
+        "attn_impl=flash",
+        "head_impl=fused"
+      ],
+      "train": "/home/tasma/data/fw25_gpt2/fineweb_train_2_5B.npy",
+      "valid": "/home/tasma/data/fw25_gpt2/fineweb_valid.npy",
+      "seq_len": 2048,
+      "batch": 512,
+      "micro": 4,
+      "steps": 0,
+      "tokens": 2500000000.0,
+      "lr": 0.0015,
+      "min_lr_ratio": 0.1,
+      "warmup": 0.02,
+      "schedule": "cosine",
+      "decay_frac": 0.2,
+      "wd": 0.1,
+      "b1": 0.9,
+      "b2": 0.95,
+      "adam_eps": 1e-08,
+      "clip": 1.0,
+      "seed": 42,
+      "data_seed": null,
+      "eval_every": 250,
+      "eval_tokens": 8000000.0,
+      "eval_batch": 4,
+      "log_every": 25,
+      "out": "/home/tasma/algebraic-supplementary/runs/standard_sink_125m/standard_sink_50k_s42",
+      "save_params": true,
+      "distributed": true,
+      "profile_steps": 0,
+      "ckpt_every": 500,
+      "keep_ckpts": 1,
+      "resume": true
+    }
+  },
+  "source": {
+    "sha256": "daf0e25c92c46d8a65a64fea1d615ededca06bf094dfa3dc2736f8296fc6aeee",
+    "git_revision": null
+  },
+  "execution_config": {
+    "vocab_size": 50257,
+    "d_model": 768,
+    "n_layers": 12,
+    "n_heads": 12,
+    "d_ff": 2048,
+    "seq_len": 2048,
+    "norm": "rms",
+    "eps": 1e-05,
+    "ffn": "swiglu",
+    "alu_beta": 1.0,
+    "pos": "rope",
+    "rope_base": 10000.0,
+    "rope_fraction": 1.0,
+    "attn": "softmax",
+    "attn_n": 8,
+    "attn_c": 1.0,
+    "sink": "learned",
+    "sink_init": 0.0,
+    "qk_norm": false,
+    "head": "ce",
+    "head_n": 16,
+    "head_c": 16.0,
+    "init_std": 0.02,
+    "out_init_scale": 1.0,
+    "dtype": "bfloat16",
+    "remat": true,
+    "attn_impl": "flash",
+    "flash_block": 512,
+    "head_impl": "fused",
+    "head_block_n": 128,
+    "head_block_v": 512
+  },
+  "backend": "tpu",
+  "jax_version": "0.6.2",
+  "batch": 16,
+  "tokenizer": "gpt2",
+  "training_metrics": {
+    "final_eval_nll": 3.201653546974307,
+    "final_eval_ppl": 24.573129445320298,
+    "train_seconds": 1589.1734385490417,
+    "mean_tok_per_s": 1588590.0670958653
+  },
+  "config": {
+    "vocab_size": 50257,
+    "d_model": 768,
+    "n_layers": 12,
+    "n_heads": 12,
+    "d_ff": 2048,
+    "seq_len": 2048,
+    "norm": "rms",
+    "eps": 1e-05,
+    "ffn": "swiglu",
+    "alu_beta": 1.0,
+    "pos": "rope",
+    "rope_base": 10000.0,
+    "rope_fraction": 1.0,
+    "attn": "softmax",
+    "attn_n": 8,
+    "attn_c": 1.0,
+    "sink": "learned",
+    "sink_init": 0.0,
+    "qk_norm": false,
+    "head": "ce",
+    "head_n": 16,
+    "head_c": 16.0,
+    "init_std": 0.02,
+    "out_init_scale": 1.0,
+    "dtype": "bfloat16",
+    "remat": true,
+    "attn_impl": "flash",
+    "flash_block": 512,
+    "head_impl": "fused",
+    "head_block_n": 128,
+    "head_block_v": 512
+  },
+  "predictions": "/home/tasma/algebraic-supplementary/results/standard_sink/standard_sink_50k_s42_zero_shot.predictions.jsonl",
+  "predictions_sha256": "388175ac61acbe1596f87d044557145db6cef77dffdfdea14b831682c29c2feb"
+}

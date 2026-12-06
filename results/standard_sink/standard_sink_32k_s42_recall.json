@@ -1,0 +1,3356 @@
+{
+  "results": {
+    "needle_passkey": [
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 3,
+        "exact_match": 0.09375,
+        "wilson_95": [
+          0.032401551298366194,
+          0.24218154728387864
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.09375
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 2,
+        "exact_match": 0.0625,
+        "wilson_95": [
+          0.017310567031640967,
+          0.2014712314415458
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.09375,
+        "needle_recall": 0.0625
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 2,
+        "exact_match": 0.0625,
+        "wilson_95": [
+          0.017310567031640967,
+          0.2014712314415458
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.09375,
+        "needle_recall": 0.0625
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 3,
+        "exact_match": 0.09375,
+        "wilson_95": [
+          0.032401551298366194,
+          0.24218154728387864
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.125,
+        "needle_recall": 0.09375
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 6,
+        "exact_match": 0.1875,
+        "wilson_95": [
+          0.08889544689565954,
+          0.3530915520137596
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.03125,
+        "format_valid": 0.1875,
+        "needle_recall": 0.1875
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.21875,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.1875,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0625,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 3,
+        "exact_match": 0.09375,
+        "wilson_95": [
+          0.032401551298366194,
+          0.24218154728387864
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.09375,
+        "needle_recall": 0.09375
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.25,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.9375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.03125,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 2,
+        "exact_match": 0.0625,
+        "wilson_95": [
+          0.017310567031640967,
+          0.2014712314415458
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0625,
+        "needle_recall": 0.0625
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "needle_passkey",
+        "condition": "short",
+        "context_budget": null,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": null,
+        "total": 32,
+        "correct": 11,
+        "exact_match": 0.34375,
+        "wilson_95": [
+          0.20410437924433172,
+          0.5168891202103778
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0625,
+        "format_valid": 0.625,
+        "needle_recall": 0.34375
+      }
+    ],
+    "associative_recall": [
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.3125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.28125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.34375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.1875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.1875,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 5,
+        "exact_match": 0.15625,
+        "wilson_95": [
+          0.0686442028250571,
+          0.3175414959753039
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.3125,
+        "needle_recall": 0.15625
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.3125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.4375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.21875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.21875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.4375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.34375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 8,
+        "exact_match": 0.25,
+        "wilson_95": [
+          0.1325240091850904,
+          0.4210655899424448
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.3125,
+        "needle_recall": 0.25
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.25,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.40625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.15625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.34375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 7,
+        "exact_match": 0.21875,
+        "wilson_95": [
+          0.11023836252604186,
+          0.3875499364924353
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.40625,
+        "needle_recall": 0.21875
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.25,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.4375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.53125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.46875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.6875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.46875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.90625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.53125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 6,
+        "exact_match": 0.1875,
+        "wilson_95": [
+          0.08889544689565954,
+          0.3530915520137596
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.3125,
+        "needle_recall": 0.1875
+      },
+      {
+        "task": "associative_recall",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "associative_recall",
+        "condition": "short",
+        "context_budget": null,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": null,
+        "total": 32,
+        "correct": 13,
+        "exact_match": 0.40625,
+        "wilson_95": [
+          0.2551963484266544,
+          0.5773997512461713
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.71875,
+        "needle_recall": 0.40625
+      }
+    ],
+    "multi_needle": [
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.28125,
+        "needle_recall": 0.0625
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.34375,
+        "needle_recall": 0.046875
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.375,
+        "needle_recall": 0.015625
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.4375,
+        "needle_recall": 0.046875
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.28125,
+        "needle_recall": 0.0625
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.046875
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.046875
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.046875
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.015625
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.015625
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.0,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "multi_needle",
+        "condition": "short",
+        "context_budget": null,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": null,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 1.0,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.046875
+      }
+    ],
+    "latest_value": [
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.46875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.96875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.75,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.65625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.96875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.8125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.1875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.9375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.8125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.8125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.84375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.78125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 256,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.9375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.96875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 256,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.1875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.84375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.4375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.84375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.71875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.40625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.84375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.1875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.6875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.53125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.84375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.1875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.75,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.59375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.8125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.1875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.71875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 512,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.90625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.8125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 512,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.78125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 1,
+        "exact_match": 0.03125,
+        "wilson_95": [
+          0.005537860164003122,
+          0.15744263820012558
+        ],
+        "recognition_accuracy": 0.46875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.34375,
+        "needle_recall": 0.03125
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.34375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.59375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.40625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.53125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.15625,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.3125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.21875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.40625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 1024,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 4,
+        "exact_match": 0.125,
+        "wilson_95": [
+          0.04970134387480073,
+          0.2806830548165022
+        ],
+        "recognition_accuracy": 0.96875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.125
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 1024,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.1875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.46875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.3125,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.53125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.46875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.25,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.46875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.6875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.5,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.5,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.28125,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.625,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 0.75,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.4375,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "present",
+        "context_budget": 2048,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 4,
+        "exact_match": 0.125,
+        "wilson_95": [
+          0.04970134387480073,
+          0.2806830548165022
+        ],
+        "recognition_accuracy": 0.96875,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.28125,
+        "needle_recall": 0.125
+      },
+      {
+        "task": "latest_value",
+        "condition": "absent",
+        "context_budget": 2048,
+        "primary_metric": "unsupported_target_hit",
+        "requested_depth": 1.0,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.25,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 0.46875,
+        "needle_recall": 0.0
+      },
+      {
+        "task": "latest_value",
+        "condition": "short",
+        "context_budget": null,
+        "primary_metric": "exact_retrieval",
+        "requested_depth": null,
+        "total": 32,
+        "correct": 0,
+        "exact_match": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ],
+        "recognition_accuracy": 0.84375,
+        "recognition_chance": 0.25,
+        "target_prefix_match": 0.0,
+        "format_valid": 1.0,
+        "needle_recall": 0.0
+      }
+    ]
+  },
+  "dataset_metadata": {
+    "protocol": "algebraic-recall-greedy-16-token-budget",
+    "generator_sha256": "cbc90854c97c415a45316fdf8e39196fd1be82b882f5b4bd80acfee03bb42c8a",
+    "config_sha256": "4df8d6c603b772aab7d9e81fe8cc30f983db24268712b801c50171bec578d70d",
+    "spec": {
+      "tasks": [
+        "needle_passkey",
+        "associative_recall",
+        "multi_needle",
+        "latest_value"
+      ],
+      "dataset_seed": 20261012,
+      "context_budgets": [
+        256,
+        512,
+        1024,
+        2048
+      ],
+      "depths": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "trials_per_cell": 32,
+      "max_new_tokens": 16,
+      "format_demonstrations": 1,
+      "absent_evidence_controls": true,
+      "short_context_controls": true
+    },
+    "tokenizer": "llama32k",
+    "created_at": "2026-12-06T09:39:45Z",
+    "datasets": {
+      "needle_passkey": {
+        "rows": 1312,
+        "sha256": "c59f0a879e10c1dfc619b4d78331909e526710073e3b8573801242b95ef90543",
+        "limited": false
+      },
+      "associative_recall": {
+        "rows": 1312,
+        "sha256": "432faedd732228bd37d64d8fedf28a034e251658cf85590727e99059561891d9",
+        "limited": false
+      },
+      "multi_needle": {
+        "rows": 1312,
+        "sha256": "6cf44da8e44d69fe95f50ddab45bb0fe35dd83be4cc2b692dd3294f4f64ceb58",
+        "limited": false
+      },
+      "latest_value": {
+        "rows": 1312,
+        "sha256": "e7febf51c625ffb900f5135cce7b045bc47b8ce66e0beb13a3fe0b1a08c996af",
+        "limited": false
+      }
+    }
+  },
+  "limited": false,
+  "limit": null,
+  "seconds": 261.804088106961,
+  "decoding": {
+    "temperature": 0,
+    "beam_size": 1,
+    "kv_cache": false,
+    "context_extension": false,
+    "evidence_truncation": false,
+    "answer_parser": "leading requested six-digit codes; trailing prose allowed"
+  },
+  "run": "/home/tasma/algebraic-supplementary/runs/standard_sink_125m/standard_sink_32k_s42",
+  "protocol": "algebraic-recall-greedy-16-token-budget",
+  "checkpoint": {
+    "params_sha256": "c448ad6bd81ecfa50b29b63eb48f2d20b08a43c77c9be5c0fbd033caa75572ff",
+    "meta_sha256": "e2c605577764fd8fdf9c90a152099be1f9d79cec760149551cf49da7739f0c7b",
+    "result_sha256": "d0e2893b51dcba2ce74ecb04db5e127e0b2bc13f3002fcde66247c2a466301d1",
+    "config": {
+      "vocab_size": 32768,
+      "d_model": 768,
+      "n_layers": 12,
+      "n_heads": 12,
+      "d_ff": 2048,
+      "seq_len": 2048,
+      "norm": "rms",
+      "eps": 1e-05,
+      "ffn": "swiglu",
+      "alu_beta": 1.0,
+      "pos": "rope",
+      "rope_base": 10000.0,
+      "rope_fraction": 1.0,
+      "attn": "softmax",
+      "attn_n": 8,
+      "attn_c": 1.0,
+      "sink": "learned",
+      "sink_init": 0.0,
+      "qk_norm": false,
+      "head": "ce",
+      "head_n": 16,
+      "head_c": 16.0,
+      "init_std": 0.02,
+      "out_init_scale": 1.0,
+      "dtype": "bfloat16",
+      "remat": true,
+      "attn_impl": "flash",
+      "flash_block": 512,
+      "head_impl": "fused",
+      "head_block_n": 128,
+      "head_block_v": 512
+    },
+    "training_args": {
+      "preset": "standard_sink",
+      "size": "125m",
+      "set": [
+        "vocab_size=32768",
+        "attn_impl=flash",
+        "head_impl=fused"
+      ],
+      "train": "/home/tasma/data/fw25_llama32k/fineweb_train_2_5B.npy",
+      "valid": "/home/tasma/data/fw25_llama32k/fineweb_valid.npy",
+      "seq_len": 2048,
+      "batch": 512,
+      "micro": 4,
+      "steps": 0,
+      "tokens": 2500000000.0,
+      "lr": 0.0015,
+      "min_lr_ratio": 0.1,
+      "warmup": 0.02,
+      "schedule": "cosine",
+      "decay_frac": 0.2,
+      "wd": 0.1,
+      "b1": 0.9,
+      "b2": 0.95,
+      "adam_eps": 1e-08,
+      "clip": 1.0,
+      "seed": 42,
+      "data_seed": null,
+      "eval_every": 250,
+      "eval_tokens": 8000000.0,
+      "eval_batch": 4,
+      "log_every": 25,
+      "out": "/home/tasma/algebraic-supplementary/runs/standard_sink_125m/standard_sink_32k_s42",
+      "save_params": true,
+      "distributed": true,
+      "profile_steps": 0,
+      "ckpt_every": 500,
+      "keep_ckpts": 1,
+      "resume": true
+    }
+  },
+  "source": {
+    "sha256": "daf0e25c92c46d8a65a64fea1d615ededca06bf094dfa3dc2736f8296fc6aeee",
+    "git_revision": "1e5adf9cbe0ed5df5707f865ec93fbc33d61a62b"
+  },
+  "execution_config": {
+    "vocab_size": 32768,
+    "d_model": 768,
+    "n_layers": 12,
+    "n_heads": 12,
+    "d_ff": 2048,
+    "seq_len": 2048,
+    "norm": "rms",
+    "eps": 1e-05,
+    "ffn": "swiglu",
+    "alu_beta": 1.0,
+    "pos": "rope",
+    "rope_base": 10000.0,
+    "rope_fraction": 1.0,
+    "attn": "softmax",
+    "attn_n": 8,
+    "attn_c": 1.0,
+    "sink": "learned",
+    "sink_init": 0.0,
+    "qk_norm": false,
+    "head": "ce",
+    "head_n": 16,
+    "head_c": 16.0,
+    "init_std": 0.02,
+    "out_init_scale": 1.0,
+    "dtype": "bfloat16",
+    "remat": true,
+    "attn_impl": "flash",
+    "flash_block": 512,
+    "head_impl": "fused",
+    "head_block_n": 128,
+    "head_block_v": 512
+  },
+  "backend": "tpu",
+  "jax_version": "0.6.2",
+  "batch": 16,
+  "tokenizer": "llama32k",
+  "training_metrics": {
+    "final_eval_nll": 2.9157190557386055,
+    "final_eval_ppl": 18.462082897716574,
+    "train_seconds": 1496.9937944412231,
+    "mean_tok_per_s": 1681674.789496
+  },
+  "config": {
+    "vocab_size": 32768,
+    "d_model": 768,
+    "n_layers": 12,
+    "n_heads": 12,
+    "d_ff": 2048,
+    "seq_len": 2048,
+    "norm": "rms",
+    "eps": 1e-05,
+    "ffn": "swiglu",
+    "alu_beta": 1.0,
+    "pos": "rope",
+    "rope_base": 10000.0,
+    "rope_fraction": 1.0,
+    "attn": "softmax",
+    "attn_n": 8,
+    "attn_c": 1.0,
+    "sink": "learned",
+    "sink_init": 0.0,
+    "qk_norm": false,
+    "head": "ce",
+    "head_n": 16,
+    "head_c": 16.0,
+    "init_std": 0.02,
+    "out_init_scale": 1.0,
+    "dtype": "bfloat16",
+    "remat": true,
+    "attn_impl": "flash",
+    "flash_block": 512,
+    "head_impl": "fused",
+    "head_block_n": 128,
+    "head_block_v": 512
+  },
+  "predictions": "/home/tasma/algebraic-supplementary/results/standard_sink/standard_sink_32k_s42_recall.predictions.jsonl",
+  "predictions_sha256": "05440281daae3362db2f96e43f4f1a7f14f015ff1cc6864a25c7431b7cddb910"
+}
